@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>NutriDoc · telefon üçün redizayn maketi</title>
+<style>
+:root{--pri:#2c4f45;--priSoft:#e3ede9;--ink:#17302b;--ink2:#5b6b66;--line:#dde5e2;--canvas:#f5f7f6;--surf:#fff;--dan:#a01d12;--danSoft:#fde8e6;--warn:#8a4b05;--warnSoft:#fff4e5;--ok:#17613d;--okSoft:#e3f4ea;--info:#2f5d8a;--infoSoft:#eaf1f8;--demo:#fff4c2;--demoInk:#5b4500}
+*{box-sizing:border-box}body{margin:0;background:#e9ecef;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;color:var(--ink)}
+header.pg{max-width:1100px;margin:0 auto;padding:24px 16px 8px}header.pg h1{font-size:24px;margin:0 0 6px}header.pg p{margin:4px 0;color:var(--ink2);font-size:15px;line-height:1.45}
+.tag{display:inline-block;background:var(--demo);color:var(--demoInk);font-weight:600;font-size:12px;border-radius:6px;padding:2px 8px}
+.row{max-width:1100px;margin:0 auto;padding:18px 16px 30px;border-bottom:1px solid #d6dbdf}
+.row h2{font-size:19px;margin:0 0 4px}.row .why{color:var(--ink2);font-size:14px;margin:0 0 14px;line-height:1.45;max-width:760px}
+.pair{display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start}
+.col{display:flex;flex-direction:column;align-items:center;gap:8px}.col b{font-size:13px;color:var(--ink2);letter-spacing:.3px}
+.before{width:260px;border-radius:26px;border:6px solid #1c1c1e;opacity:.92}
+.phone{width:410px;height:864px;border-radius:52px;background:#1c1c1e;padding:10px;box-shadow:0 18px 50px rgba(20,16,50,.2);flex:none}
+@media(max-width:480px){.phone{transform:scale(.86);transform-origin:top center;margin-bottom:-120px}.before{width:200px}}
+.scr{width:390px;height:844px;border-radius:42px;overflow:hidden;background:var(--canvas);position:relative;display:flex;flex-direction:column}
+.sb{height:44px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:0 26px 0 32px;font:600 15px -apple-system,system-ui;position:relative;background:var(--surf)}
+.sb .isl{position:absolute;left:50%;top:9px;width:118px;height:30px;margin-left:-59px;border-radius:20px;background:#000}
+.chrome{height:24px;flex:none;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--demo);color:var(--demoInk);font-size:12px;font-weight:600}
+.chrome i{width:7px;height:7px;border-radius:50%;background:var(--ok);display:inline-block}
+.top{background:var(--surf);padding:8px 16px 10px;border-bottom:1px solid var(--line);flex:none}
+.back{font-size:17px;color:var(--pri);font-weight:600}
+.h1{font-size:28px;font-weight:700;margin:2px 0 0}.sub{font-size:15px;color:var(--ink2)}
+.body{flex:1;overflow:hidden;padding:12px 16px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:14px}
+.hero{background:var(--pri);color:#fff;border:0}.hero .sub{color:#cfe0da}
+.btn{display:flex;align-items:center;justify-content:center;height:50px;border-radius:14px;font-size:17px;font-weight:600;background:var(--pri);color:#fff}
+.btn.light{background:var(--surf);color:var(--pri);border:1px solid var(--line)}.btn.onhero{background:#fff;color:var(--pri)}
+.safety{display:flex;align-items:center;gap:8px;background:var(--danSoft);color:var(--dan);border-left:4px solid var(--dan);border-radius:10px;padding:9px 12px;font-size:15px;font-weight:600}
+.safety span.more{margin-left:auto;background:var(--dan);color:#fff;border-radius:999px;padding:1px 8px;font-size:13px}
+.seg{display:flex;gap:6px;overflow:hidden}.seg div{padding:9px 14px;border-radius:999px;font-size:15px;font-weight:600;background:var(--surf);border:1px solid var(--line);white-space:nowrap}.seg .on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kpi .v{font-size:26px;font-weight:700}.kpi .l{font-size:14px;color:var(--ink2)}
+.list .it{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.list .it:last-child{border:0}
+.tm{font-weight:700;font-size:17px;width:52px}.nm{font-size:17px;font-weight:600}.mt{font-size:15px;color:var(--ink2)}
+.av{width:40px;height:40px;border-radius:50%;background:var(--priSoft);color:var(--pri);display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+.pill{font-size:13px;font-weight:600;border-radius:999px;padding:3px 9px;white-space:nowrap}.p-ok{background:var(--okSoft);color:var(--ok)}.p-w{background:var(--warnSoft);color:var(--warn)}.p-d{background:var(--danSoft);color:var(--dan)}.p-i{background:var(--infoSoft);color:var(--info)}
+.bar{flex:none;background:var(--surf);border-top:1px solid var(--line);padding:10px 16px 30px;display:flex;gap:10px;align-items:center}
+.bar .btn{flex:1}.ic{width:50px;height:50px;border-radius:14px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--pri);flex:none;background:var(--surf)}
+.tabs{flex:none;display:flex;justify-content:space-around;background:var(--surf);border-top:1px solid var(--line);padding:8px 4px 26px;font-size:12px;color:var(--ink2);text-align:center}
+.tabs div{width:70px}.tabs .on{color:var(--pri);font-weight:700}.tabs .g{font-size:20px;display:block;margin-bottom:2px}
+.steps{display:flex;gap:4px}.steps i{flex:1;height:5px;border-radius:3px;background:var(--line)}.steps i.on{background:var(--pri)}
+.big{display:flex;align-items:center;justify-content:space-between;gap:10px}.big .pm{width:56px;height:56px;border-radius:16px;background:var(--priSoft);color:var(--pri);font-size:28px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.big .val{font-size:44px;font-weight:700;text-align:center;flex:1}.big .val small{font-size:18px;color:var(--ink2);font-weight:600}
+.lbl{font-size:15px;color:var(--ink2);font-weight:600;margin-bottom:6px}
+.field{height:54px;border:1.5px solid var(--line);border-radius:14px;display:flex;align-items:center;padding:0 14px;font-size:17px;background:var(--surf)}
+.field.f{border-color:var(--pri)}
+.key{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#d1d5db;padding:8px 6px 30px;flex:none}.key div{background:#fff;border-radius:8px;height:44px;display:flex;align-items:center;justify-content:center;font-size:22px}
+.bubble{max-width:78%;padding:10px 13px;border-radius:18px;font-size:16px;line-height:1.35}.me{align-self:flex-end;background:var(--pri);color:#fff;border-bottom-right-radius:6px}.them{align-self:flex-start;background:var(--surf);border:1px solid var(--line);border-bottom-left-radius:6px}
+.quick{display:flex;gap:6px;overflow:hidden}.quick div{border:1px solid var(--line);background:var(--surf);border-radius:999px;padding:7px 12px;font-size:14px;white-space:nowrap;color:var(--pri);font-weight:600}
+.note{font-size:13px;color:var(--ink2);line-height:1.4}
+ul.ch{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--ink);line-height:1.5;max-width:420px}
+</style></head><body>
+<header class="pg">
+<h1>NutriDoc · telefon üçün redizayn maketi</h1>
+<p><span class="tag">MAKET · SIMULATED · sintetik data</span> — kod hələ dəyişməyib (yalnız şrift 17 px). Hər bölmədə solda <b>indiki</b> ekran (iPhone 390×844 ölçmə şəkli), sağda <b>telefon üçün yeni</b> quruluş.</p>
+<p>Prinsip: bir ekran — bir əsas iş; əsas düymə aşağıda (baş barmaq zonası); bir sırada ≤4 düymə; təhlükə siqnalı yığılır, amma heç vaxt gizlənmir; formalar addım-addım; mikrofon məzmunu örtmür. Rəng və üslub — təsdiqlənmiş hibrid (Forest).</p>
+</header>
+
+<section class="row"><h2>1. Ana səhifə → «Bu gün»</h2>
+<p class="why">İndi: ilk ekranı demo kartı, iki xəbərdarlıq və bələdçi tutur; növbəti görüş aşağıdadır. Yeni: görüşlər arasında 30 saniyəlik baxış üçün — yuxarıda növbəti pasiyent və bir düymə, təhlükə bir sətirdə, sonra günün sırası.</p>
+<div class="pair"><div class="col"><b>İNDİKİ</b><img class="before" src="before/_.png" alt="indiki ana səhifə"></div>
+<div class="col"><b>YENİ</b><div class="phone"><div class="scr">
+<div class="sb"><span>9:41</span><span class="isl"></span><span>5G ▮</span></div>
+<div class="chrome">Demo · real pasiyent məlumatı yox <i></i> Onlayn</div>
+<div class="top"><div class="sub">Bazar ertəsi · 21 dekabr</div><div class="h1">Bu gün</div></div>
+<div class="body">
+<div class="safety">⚠ Yeni allergen bildirişi: Leyla H. — Fındıq<span class="more">+1</span></div>
+<div class="card hero"><div class="sub">Növbəti · 10:00 · 25 dəq sonra</div><div style="font-size:22px;font-weight:700;margin:4px 0 2px">Tural Kərimov</div><div class="sub">P-0151 · İlkin konsultasiya · 60 dəq</div>
+<div style="display:flex;gap:6px;margin:10px 0 12px"><span class="pill p-w">Plan yoxdur</span><span class="pill p-i">Anket doldurulub</span></div>
+<div class="btn onhero">Vizitə başla</div></div>
+<div class="card list" style="padding:4px 14px">
+<div class="it"><span class="tm">12:30</span><div style="flex:1"><div class="nm">Rauf Əliyev</div><div class="mt">Təkrar · 30 dəq</div></div><span class="pill p-ok">Təsdiq</span></div>
+<div class="it"><span class="tm">14:00</span><div style="flex:1"><div class="nm">Elnur Abdullayev</div><div class="mt">Plana baxış · 45 dəq</div></div><span class="pill p-ok">Təsdiq</span></div>
+<div class="it"><span class="tm">16:00</span><div style="flex:1"><div class="nm">Aysel Nəbiyeva</div><div class="mt">Nəticəyə baxış</div></div><span class="pill p-w">Gözləyir</span></div>
+</div>
+<div class="kpis"><div class="card kpi"><div class="v">7</div><div class="l">Geri dönüş</div></div><div class="card kpi"><div class="v">10</div><div class="l">Cavabsız mesaj</div></div></div>
+</div>
+<div class="tabs"><div class="on"><span class="g">⌂</span>Bu gün</div><div><span class="g">☺</span>Pasiyentlər</div><div><span class="g">✦</span>Assistent</div><div><span class="g">▦</span>Təqvim</div><div><span class="g">≡</span>İdarəetmə</div></div>
+</div></div></div>
+<ul class="ch"><li>3 xidməti zolaq → 1 nazik zolaq (24 px)</li><li>Növbəti görüş ilk ekranda, «Vizitə başla» baş barmaq zonasında</li><li>Xəbərdarlıqlar bir sətir; toxunanda siyahı vərəqi</li><li>Bələdçi və «Demo sıfırla» → Profil</li></ul>
+</div></section>
+
+<section class="row"><h2>2. Pasiyent kartı</h2>
+<p class="why">İndi: başlıq + 3 böyük xəbərdarlıq + 6 düymə; iPhone SE-də düymələr görünmür, mikrofon 6-cı düyməni örtür. Yeni: yığcam başlıq, bir sətir təhlükə zolağı, yapışqan bölmələr, ilk ekranda göstəricilər, aşağıda sabit əməl paneli.</p>
+<div class="pair"><div class="col"><b>İNDİKİ</b><img class="before" src="before/_patient_P-0142.png" alt="indiki pasiyent kartı"></div>
+<div class="col"><b>YENİ</b><div class="phone"><div class="scr">
+<div class="sb"><span>9:41</span><span class="isl"></span><span>5G ▮</span></div>
+<div class="chrome">Demo <i></i> Onlayn</div>
+<div class="top"><div class="back">‹ Pasiyentlər</div>
+<div style="display:flex;gap:12px;align-items:center;margin-top:8px"><div class="av" style="width:48px;height:48px;font-size:18px">LH</div><div><div style="font-size:22px;font-weight:700">Leyla Hüseynova</div><div class="sub">P-0142 · 34 · qadın · Aktiv plan v2</div></div></div></div>
+<div class="body">
+<div class="safety">⛔ Təhlükə: Balıq allergiyası (həkim)<span class="more">+2</span></div>
+<div class="seg"><div class="on">Xülasə</div><div>Ölçülər</div><div>Plan</div><div>Mesaj</div><div>Tarixçə</div></div>
+<div class="kpis"><div class="card kpi"><div class="l">Son çəki · 20.12</div><div class="v">71,6 kq</div><div class="mt" style="color:var(--ok)">−1,0 kq / 2 həftə</div></div><div class="card kpi"><div class="l">Əməl etmə · 7 gün</div><div class="v">74%</div><div class="mt">7/7 gün qeyd</div></div></div>
+<div class="card"><div class="lbl">Növbəti görüş</div><div class="nm">23 dekabr · 11:00</div><div class="mt">Plana baxış · Klinikada</div></div>
+<div class="card"><div class="lbl">Plan v3 · qaralama</div><div class="mt">Baxışçı: Dr. N. Əliyeva · təsdiq gözləyir</div></div>
+</div>
+<div class="bar"><div class="btn">Vizitə başla</div><div class="ic">✆</div><div class="ic">✉</div><div class="ic">⋯</div></div>
+</div></div></div>
+<ul class="ch"><li>Xəbərdarlıqlar: ən ağırı həmişə görünür (rəng + mətn), «+2» → vərəq. Tam siyahı və təsdiq axını dəyişmir</li><li>6 düymə → 1 əsas + 3 ikon; «⋯»: Aylıq hesabat, Görüş təyin et, Plan</li><li>Bölmələr yuxarıda yapışqan; göstəricilər ilk ekranda</li><li>Mikrofon «⋯» və Vizit ekranındadır — məzmunu örtmür</li></ul>
+</div></section>
+
+<section class="row"><h2>3. Vizit rejimi (konsultasiya zamanı)</h2>
+<p class="why">İndi: adi forma sahələri. Yeni: ölçü kartları — böyük rəqəm, ± düymələri, əvvəlki dəyər və fərq; rəqəm klaviaturası; avtomatik saxlama; səs qeydi yalnız toxunanda və razılıqla.</p>
+<div class="pair"><div class="col"><b>İNDİKİ</b><img class="before" src="before/_visit_P-0142.png" alt="indiki vizit rejimi"></div>
+<div class="col"><b>YENİ</b><div class="phone"><div class="scr">
+<div class="sb"><span>9:41</span><span class="isl"></span><span>5G ▮</span></div>
+<div class="chrome">Demo <i></i> Onlayn · avtomatik saxlanır</div>
+<div class="top"><div style="display:flex;justify-content:space-between"><span class="back">‹ Kart</span><span class="pill p-ok">Vizit · 12:04</span></div><div style="font-size:20px;font-weight:700;margin-top:6px">Leyla Hüseynova · P-0142</div></div>
+<div class="body">
+<div class="seg"><div class="on">Çəki</div><div>Bel</div><div>Təzyiq</div><div>Qeyd</div></div>
+<div class="card"><div class="lbl">Çəki, kq</div>
+<div class="big"><div class="pm">−</div><div class="val">71,2<small> kq</small></div><div class="pm">+</div></div>
+<div class="mt" style="text-align:center;margin-top:6px">Əvvəlki: 71,6 · 20.12 → <b style="color:var(--ok)">−0,4</b></div></div>
+<div class="card" style="display:flex;align-items:center;gap:12px"><div class="ic" style="border-radius:50%">🎙</div><div><div class="nm" style="font-size:16px">Səs qeydi</div><div class="mt">Yalnız toxunanda · pasiyent razılığı: var</div></div></div>
+</div>
+<div class="bar"><div class="btn light">Növbəti: Bel</div><div class="btn">Bitir</div></div>
+<div class="key"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>,</div><div>0</div><div>⌫</div></div>
+</div></div></div>
+<ul class="ch"><li>Bir ölçü — bir ekran; rəqəm klaviaturası özü açılır</li><li>± düymələri 0,1 kq addımla (bir əllə düzəliş)</li><li>Əvvəlki dəyər və fərq yanında — yazmadan müqayisə</li><li>Gizli/avtomatik səs yazısı yoxdur</li></ul>
+</div></section>
+
+<section class="row"><h2>4. Qiymətləndirmə — addım-addım</h2>
+<p class="why">İndi: 5 bölmə və 7 sahə bir səhifədə, tarix mətn kimi yazılır. Yeni: 5 addım, hər addım bir ekran; sistem tarix seçicisi; «Növbəti» aşağıda; təsdiq addımında pasiyentin tam adı və ID-si.</p>
+<div class="pair"><div class="col"><b>İNDİKİ</b><img class="before" src="before/_assess_P-0142.png" alt="indiki qiymətləndirmə"></div>
+<div class="col"><b>YENİ</b><div class="phone"><div class="scr">
+<div class="sb"><span>9:41</span><span class="isl"></span><span>5G ▮</span></div>
+<div class="chrome">Demo <i></i> Onlayn · qaralama saxlanır</div>
+<div class="top"><div style="display:flex;justify-content:space-between"><span class="back">‹ Bağla</span><span class="sub">Addım 1 / 5</span></div><div style="font-size:22px;font-weight:700;margin:6px 0 8px">Ölçülər</div><div class="steps"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+<div class="body" style="gap:14px">
+<div><div class="lbl">Doğum tarixi</div><div class="field">27 mart 1985 <span style="margin-left:auto;color:var(--ink2)">▾</span></div></div>
+<div><div class="lbl">Cins</div><div class="seg"><div class="on" style="flex:1;text-align:center">Qadın</div><div style="flex:1;text-align:center">Kişi</div></div></div>
+<div style="display:flex;gap:10px"><div style="flex:1"><div class="lbl">Çəki, kq</div><div class="field f">72</div></div><div style="flex:1"><div class="lbl">Boy, sm</div><div class="field">165</div></div></div>
+<div><div class="lbl">Bel çevrəsi, sm · istəyə görə</div><div class="field" style="color:var(--ink2)">—</div></div>
+<div class="note">Rəqəm hədləri və formula seçimi klinik qaydalara görədir (dəyişmir). Tarix sistem seçicisi ilə — yazı səhvi yox.</div>
+</div>
+<div class="bar"><div class="btn">Növbəti: Aktivlik</div></div>
+</div></div></div>
+<ul class="ch"><li>Uzun səhifə → 5 qısa addım; irəliləyiş zolağı</li><li>«Saxla» düymələri yox — hər sahə avtomatik qaralamaya yazılır</li><li>5-ci addım «Təsdiqə göndər»: tam ad + ID, D2 (başqa həkim təsdiqləyir) eyni qalır</li></ul>
+</div></section>
+
+<section class="row"><h2>5. Görüşlər (gün siyahısı)</h2>
+<p class="why">İndi: tarix mətn sahəsinə yazılır, hər görüşdə 6 düymə. Yeni: gün zolağı; hər görüşdə vəziyyətə görə <b>bir</b> düymə (Gəldi → Başla → Bitir); Köçür / Gəlmədi / Ləğv sürüşdürmə ilə və ya «⋯» vərəqində.</p>
+<div class="pair"><div class="col"><b>İNDİKİ</b><img class="before" src="before/_practice_appts.png" alt="indiki görüşlər"></div>
+<div class="col"><b>YENİ</b><div class="phone"><div class="scr">
+<div class="sb"><span>9:41</span><span class="isl"></span><span>5G ▮</span></div>
+<div class="chrome">Demo <i></i> Onlayn</div>
+<div class="top"><div class="h1" style="font-size:24px">Görüşlər</div>
+<div style="display:flex;gap:6px;margin-top:10px">
+<div style="flex:1;text-align:center;background:var(--pri);color:#fff;border-radius:12px;padding:6px 0"><div style="font-size:12px">B.e</div><b style="color:#fff">21</b></div><div style="flex:1;text-align:center;border:1px solid var(--line);border-radius:12px;padding:6px 0"><div style="font-size:12px">Ç.a</div><b>22</b></div><div style="flex:1;text-align:center;border:1px solid var(--line);border-radius:12px;padding:6px 0"><div style="font-size:12px">Ç</div><b>23</b></div><div style="flex:1;text-align:center;border:1px solid var(--line);border-radius:12px;padding:6px 0"><div style="font-size:12px">C.a</div><b>24</b></div><div style="flex:1;text-align:center;border:1px solid var(--line);border-radius:12px;padding:6px 0"><div style="font-size:12px">C</div><b>25</b></div></div></div>
+<div class="body">
+<div class="card" style="border-left:4px solid var(--ok)"><div style="display:flex;justify-content:space-between"><span class="tm">10:00</span><span class="pill p-ok">Gəldi</span></div><div class="nm">Tural Kərimov · P-0151</div><div class="mt">İlkin · 60 dəq · əyani</div><div style="display:flex;gap:8px;margin-top:10px"><div class="btn" style="flex:1;height:46px">Başla</div><div class="ic" style="height:46px">⋯</div></div></div>
+<div class="card"><div style="display:flex;justify-content:space-between"><span class="tm">12:30</span><span class="pill p-i">Təsdiqlənib</span></div><div class="nm">Rauf Əliyev · P-0143</div><div class="mt">Təkrar · 30 dəq</div><div style="display:flex;gap:8px;margin-top:10px"><div class="btn light" style="flex:1;height:46px">Gəldi</div><div class="ic" style="height:46px">⋯</div></div></div>
+<div class="card" style="opacity:.95"><div style="display:flex;justify-content:space-between"><span class="tm">14:00</span><span class="pill p-i">Təsdiqlənib</span></div><div class="nm">Elnur Abdullayev · P-0163</div><div class="mt">Plana baxış · 45 dəq</div><div class="note" style="margin-top:6px">← sürüşdür: Köçür · Gəlmədi · Ləğv</div></div>
+</div>
+<div class="bar"><div class="btn">+ Yeni görüş</div></div>
+</div></div></div>
+<ul class="ch"><li>Tarix mətni → gün zolağı (toxun, sürüşdür)</li><li>6 düymə → vəziyyətə görə 1 əsas + «⋯»</li><li>Status rəngi kartın sol kənarında və mətnlə</li></ul>
+</div></section>
+
+<section class="row"><h2>6. Yazışma</h2>
+<p class="why">İndi: kontekst kartı ekranın yuxarı yarısını tutur, cavab sahəsi aşağıda itir. Yeni: kontekst bir sətir (toxunanda vərəq), mesajlar mərkəzdə, yazma sahəsi və hazır cavablar aşağıda sabit.</p>
+<div class="pair"><div class="col"><b>İNDİKİ</b><img class="before" src="before/_thread_P-0142.png" alt="indiki yazışma"></div>
+<div class="col"><b>YENİ</b><div class="phone"><div class="scr">
+<div class="sb"><span>9:41</span><span class="isl"></span><span>5G ▮</span></div>
+<div class="chrome">Demo <i></i> Onlayn</div>
+<div class="top"><div class="back">‹ Mesajlar</div><div style="font-size:20px;font-weight:700;margin-top:4px">Leyla Hüseynova · P-0142</div>
+<div style="display:flex;gap:6px;margin-top:8px"><span class="pill p-ok">Plan v2 · 1600 kkal</span><span class="pill p-d">Qadağa: Balıq</span><span class="pill p-w">Fındıq?</span></div></div>
+<div class="body" style="justify-content:flex-end">
+<div class="note" style="text-align:center">Bu gün 01:15 · Qida əvəzetməsi</div>
+<div class="bubble them">Səhər sırnik yazılıb, amma süd qadağam var. Nə ilə əvəz edim?</div>
+<div class="bubble me">Salam! Sırnik əvəzinə yulaf sıyığı (su ilə) + alma ola bilər. Planı yeniləyirəm.</div>
+<div class="note" style="text-align:right">Qaralama · göndərilməyib</div>
+</div>
+<div style="flex:none;padding:8px 16px 0;background:var(--canvas)"><div class="quick"><div>Planda əvəzə bax</div><div>Görüş təklif et</div><div>Sağ olun</div></div></div>
+<div class="bar"><div class="field" style="flex:1;height:48px;color:var(--ink2)">Cavab yazın…</div><div class="ic" style="border-radius:50%">🎙</div><div class="ic" style="border-radius:50%;background:var(--pri);color:#fff">➤</div></div>
+</div></div></div>
+<ul class="ch"><li>Kontekst kartı → 3 nişan (toxunanda tam kontekst vərəqi)</li><li>Yazma sahəsi klaviatura ilə birlikdə qalxır</li><li>«Diaqnoz və dərman dəyişikliyi yazılmır» qaydası göndərmə yoxlamasında qalır</li></ul>
+</div></section>
+
+<section class="row" style="border:0"><h2>Növbəti addım</h2>
+<p class="why">Tam ekran-ekran qiymətləndirmə (21 ekran) və qəbul meyarları: <b>PHONE_FIRST_REDESIGN.md</b>. Founder təsdiqindən sonra R1→R5 mərhələləri ilə koda keçirilir; hər mərhələ ölçmə testi (iPhone SE-də əsas əməl görünür, ≤4 düymə, mikrofon örtmür) və tam regresiya ilə yoxlanır.</p></section>
+</body></html>
